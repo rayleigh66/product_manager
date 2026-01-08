@@ -1,0 +1,19 @@
+2024-05-23 Update Log:
+- Feature: Added Chinese/English language switching support.
+- Feature: Added Logo and System Name customization in General Settings (Admin only).
+- Feature: Implemented "My Collaboration" view with task list and status.
+- UX Improvement: Optimized mobile layout. Product grid is now 1 column on mobile to reduce crowding.
+- UX Improvement: Responsive Sidebar. Sidebar is hidden on mobile and toggled via hamburger menu.
+- Security: Enforced strict permission checks for Product Editing (Admin/Editor only).
+- System: Initialized change logging.
+
+2024-05-24 Update Log:
+- Feature: Added "Personal Style Library" for draft products.
+- Feature: Implemented Batch Publishing mechanism (Draft -> Public) with optional schedule date.
+- Feature: Added "User Management" module for Admins (Add/Delete Users, Auto-generate ID: role+001).
+- Feature: Added Notification System (Messages & Pending Tasks) in header.
+- Feature: Implemented "Amazon-style" Full Product Detail Page.
+- UX Improvement: Modal preview now links to the full detail page.
+- Security: Restricted "Field Settings" and "User Management" visibility strictly to Admins.
+- UX Improvement: "General Settings" now shows Profile/Password edit for non-admins.
+- Documentation: Added README.txt with deployment and database configuration guidelines.
